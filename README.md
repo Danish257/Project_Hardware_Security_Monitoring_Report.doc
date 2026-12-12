@@ -12,9 +12,8 @@ Memory protection, register integrity, interrupt authorization, and privilege en
   <kbd>COAL Project 30</kbd>
 </p>
 
-![Hardware security monitor showing the initialized virtual CPU and protected memory region](assets/dashboard_initial.png)
 
-> **Project scope:** This application operates on its own virtual CPU model. It is an educational demonstration of security policies; it does not inspect the host processor or enforce operating-system permissions.
+ **Project scope:** This application operates on its own virtual CPU model. It is an educational demonstration of security policies; it does not inspect the host processor or enforce operating-system permissions.
 
 ## Contents
 
@@ -550,6 +549,4 @@ For code changes, describe the resulting behavior, keep the implementation and d
 **Project:** 30 - Hardware-Level Security Monitoring System  
 **University:** Khawaja Fareed University of Engineering and Information Technology.
 
-## License
 
-This distribution does not include a software license file.
