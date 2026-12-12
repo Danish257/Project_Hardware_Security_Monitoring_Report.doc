@@ -1087,7 +1087,6 @@ For code changes, describe the resulting behavior, keep the implementation and d
 | Typed author signature | Registration number |
 | --- | --- |
 | ***Danish Javid*** | CSEC231102103 |
-| ***Fatima Javid*** | CSEC231102058 |
 
 **Course:** Computer Organization & Assembly Language (COAL)  
 **Project:** 30 - Hardware-Level Security Monitoring System  
