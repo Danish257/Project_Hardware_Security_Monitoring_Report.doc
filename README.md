@@ -114,7 +114,6 @@ Both commands run all 18 guided scenarios and exit without opening a window. Use
 
 **Completed guided demonstration**
 
-![Completed 18-step demonstration showing 9 allowed events, 6 blocked events, 3 restored register anomalies, and 9 alerts](assets/dashboard_complete.png)
 
 The captures show the delivered application running in the Linux verification environment. Window fonts and decorations may differ on Windows.
 
